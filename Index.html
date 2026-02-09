@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Talha | Executive MS Office Expert</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #4f46e5;
+            --accent: #f59e0b;
+            --dark: #0f172a;
+        }
+        body { font-family: 'Outfit', sans-serif; scroll-behavior: smooth; }
+        .font-serif { font-family: 'Playfair Display', serif; }
+        
+        .hero-section {
+            background: radial-gradient(circle at top right, #312e81, #0f172a);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .glass {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .service-card {
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .service-card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            border-color: var(--primary);
+        }
+
+        .profile-container {
+            position: relative;
+            z-index: 1;
+        }
+        .profile-container::before {
+            content: '';
+            position: absolute;
+            inset: -10px;
+            background: linear-gradient(45deg, var(--primary), var(--accent));
+            border-radius: 40px;
+            z-index: -1;
+            filter: blur(20px);
+            opacity: 0.5;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+        .float-anim { animation: float 6s ease-in-out infinite; }
+
+        .custom-shape {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            overflow: hidden;
+            line-height: 0;
+        }
+
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #25d366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+            z-index: 1000;
+            box-shadow: 0 8px 32px rgba(37, 211, 102, 0.3);
+            transition: 0.3s;
+        }
+        .whatsapp-float:hover { transform: scale(1.1) rotate(10deg); }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Floating Contact -->
+    <a href="https://wa.me/923222419593" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Header / Navbar -->
+    <nav class="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-xl border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center">
+            <div class="text-2xl font-bold tracking-tight text-slate-900">
+                TALHA<span class="text-indigo-600">.</span>
+            </div>
+            <div class="hidden md:flex items-center space-x-10 font-medium text-slate-600">
+                <a href="#home" class="hover:text-indigo-600 transition">Home</a>
+                <a href="#about" class="hover:text-indigo-600 transition">About</a>
+                <a href="#services" class="hover:text-indigo-600 transition">Services</a>
+                <a href="https://wa.me/923222419593" class="bg-indigo-600 text-white px-6 py-2.5 rounded-full hover:bg-indigo-700 transition shadow-lg shadow-indigo-200">
+                    Hire Me
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section min-h-screen flex items-center pt-20 px-6">
+        <!-- Decoration -->
+        <div class="absolute top-20 left-10 w-64 h-64 bg-indigo-500/10 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-20 right-10 w-96 h-96 bg-amber-500/10 rounded-full blur-3xl"></div>
+
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center relative z-10">
+            <div class="space-y-8">
+                <div class="inline-flex items-center space-x-2 bg-indigo-500/10 border border-indigo-500/20 px-4 py-2 rounded-full">
+                    <span class="relative flex h-3 w-3">
+                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-indigo-400 opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-3 w-3 bg-indigo-500"></span>
+                    </span>
+                    <span class="text-indigo-400 text-sm font-bold tracking-wider uppercase">Available for New Projects</span>
+                </div>
+                
+                <h1 class="text-6xl md:text-7xl font-serif text-white leading-[1.1]">
+                    Modern <br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-amber-400">Data Specialist</span>
+                </h1>
+                
+                <p class="text-xl text-slate-300 max-w-lg leading-relaxed font-light">
+                    Main ek professional MS Office Expert hoon jo aapke data ko organize, automate aur visuals mein convert karne mein madad karta hai.
+                </p>
+
+                <div class="flex flex-wrap gap-5">
+                    <a href="https://wa.me/923222419593" class="bg-indigo-600 text-white px-10 py-5 rounded-2xl font-bold hover:bg-indigo-700 transition-all flex items-center gap-3 shadow-xl shadow-indigo-900/40">
+                        Work with Me <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="https://www.fiverr.com/talhah3" target="_blank" class="glass text-white px-10 py-5 rounded-2xl font-bold hover:bg-white/10 transition-all">
+                        Fiverr Profile
+                    </a>
+                </div>
+
+                <div class="pt-8 flex items-center space-x-8 text-slate-400 text-sm">
+                    <div class="flex items-center gap-2"><i class="fas fa-check-circle text-indigo-400"></i> 100% Accuracy</div>
+                    <div class="flex items-center gap-2"><i class="fas fa-check-circle text-indigo-400"></i> On-time Delivery</div>
+                    <div class="flex items-center gap-2"><i class="fas fa-check-circle text-indigo-400"></i> Quality Support</div>
+                </div>
+            </div>
+
+            <div class="flex justify-center lg:justify-end">
+                <div class="profile-container w-72 h-80 md:w-[420px] md:h-[500px] float-anim">
+                    <img src="1000001991.jpg" alt="Talha Professional" class="w-full h-full object-cover rounded-[40px] shadow-2xl">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-32 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-20">
+                <h2 class="text-4xl md:text-5xl font-serif text-slate-900 mb-6">Expert Services</h2>
+                <p class="text-slate-500 max-w-2xl mx-auto text-lg">Aapka kaam professional aur error-free karne ke liye meri maharat.</p>
+                <div class="w-20 h-1.5 bg-indigo-600 mx-auto mt-8 rounded-full"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Excel -->
+                <div class="service-card p-10 bg-white rounded-[2.5rem] border border-slate-100 group">
+                    <div class="w-16 h-16 bg-green-50 rounded-2xl flex items-center justify-center text-green-600 text-3xl mb-8 group-hover:bg-green-600 group-hover:text-white transition-all">
+                        <i class="fas fa-file-excel"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Excel Automation</h3>
+                    <p class="text-slate-500 leading-relaxed">Automated Dashboards, Pivot Tables, Formulas aur complex data cleaning ka mukammal solution.</p>
+                </div>
+
+                <!-- Word -->
+                <div class="service-card p-10 bg-white rounded-[2.5rem] border border-slate-100 group">
+                    <div class="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center text-blue-600 text-3xl mb-8 group-hover:bg-blue-600 group-hover:text-white transition-all">
+                        <i class="fas fa-file-word"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Document Design</h3>
+                    <p class="text-slate-500 leading-relaxed">Professional Report formatting, Business proposals aur Book formatting bilkul executive style mein.</p>
+                </div>
+
+                <!-- PowerPoint -->
+                <div class="service-card p-10 bg-white rounded-[2.5rem] border border-slate-100 group">
+                    <div class="w-16 h-16 bg-orange-50 rounded-2xl flex items-center justify-center text-orange-600 text-3xl mb-8 group-hover:bg-orange-600 group-hover:text-white transition-all">
+                        <i class="fas fa-file-powerpoint"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Premium Slides</h3>
+                    <p class="text-slate-500 leading-relaxed">Pitch Decks aur Educational presentations jo aapki audience ko impress kar dein.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats / Trust -->
+    <section class="bg-indigo-950 py-20 px-6">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-4 gap-12 text-center">
+            <div>
+                <div class="text-4xl font-bold text-white mb-2">2+</div>
+                <div class="text-indigo-300 uppercase text-xs tracking-widest font-bold">Years Exp</div>
+            </div>
+            <div>
+                <div class="text-4xl font-bold text-white mb-2">100%</div>
+                <div class="text-indigo-300 uppercase text-xs tracking-widest font-bold">Accuracy</div>
+            </div>
+            <div>
+                <div class="text-4xl font-bold text-white mb-2">50+</div>
+                <div class="text-indigo-300 uppercase text-xs tracking-widest font-bold">Projects</div>
+            </div>
+            <div>
+                <div class="text-4xl font-bold text-white mb-2">24/7</div>
+                <div class="text-indigo-300 uppercase text-xs tracking-widest font-bold">Support</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section class="py-32 px-6">
+        <div class="max-w-4xl mx-auto bg-white rounded-[3rem] p-12 md:p-20 shadow-2xl border border-slate-100 text-center relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-40 h-40 bg-indigo-50 rounded-full -mr-20 -mt-20"></div>
+            <h2 class="text-4xl md:text-5xl font-serif mb-8">Let's build something <br><span class="text-indigo-600">great together.</span></h2>
+            <p class="text-slate-500 mb-12 text-lg">Aapka masla data ka ho ya design ka, main solution dene ke liye tayyar hoon.</p>
+            <div class="flex flex-col md:flex-row gap-6 justify-center items-center">
+                <a href="https://wa.me/923222419593" class="bg-indigo-600 text-white px-12 py-5 rounded-2xl font-bold hover:bg-indigo-700 transition shadow-xl">
+                    Message Now
+                </a>
+                <span class="text-slate-400 font-medium">Or email at:</span>
+                <span class="text-slate-900 font-bold border-b-2 border-indigo-600">talha.expert@email.com</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-16 border-t border-slate-100 text-center">
+        <div class="text-3xl font-bold text-slate-900 mb-8">TALHA<span class="text-indigo-600">.</span></div>
+        <div class="flex justify-center space-x-8 mb-8">
+            <a href="https://wa.me/923222419593" class="w-12 h-12 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 hover:bg-green-500 hover:text-white transition"><i class="fab fa-whatsapp"></i></a>
+            <a href="https://www.fiverr.com/talhah3" class="w-12 h-12 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 hover:bg-green-600 hover:text-white transition"><i class="fab fa-fiverr"></i></a>
+            <a href="#" class="w-12 h-12 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 hover:bg-indigo-600 hover:text-white transition"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+        <p class="text-slate-400 text-sm">© 2026 Talha | Professional MS Office Solutions | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
+
